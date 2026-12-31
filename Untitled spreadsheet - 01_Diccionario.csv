@@ -1,0 +1,30 @@
+Variable name,Description,Coding / expected range
+patient_id,Anonymized participant identifier,NTG0001–NTG0487
+center_id,Care center of inclusion,1=Center A; 2=Center B; 3=Center C; 4=Center D
+age_years,Age at start of follow-up,18–89
+sex,Recorded sex,1=Male; 2=Female
+bmi_kg_m2,Body mass index,16.0–43.0
+education_level,Educational level,1=Primary; 2=Secondary; 3=Technical/professional; 4=University/postgraduate
+employment_status,Employment status,1=Paid employment; 2=Retired; 3=Not working; 4=Other
+disease_duration_months,Time since diagnosis of trigeminal neuralgia,1–180
+pain_branch,Predominant trigeminal branch,1=V1; 2=V2; 3=V3; 4=Multibranch
+bilateral_pain,Bilateral involvement,0=No; 1=Yes
+pain_phenotype,Predominant clinical phenotype,0=Continuous/mixed; 1=Paroxysmal
+baseline_nrs,Pain intensity measured with the numeric rating scale (NRS),0=No pain; 10=Worst imaginable pain
+comorbidity_count,Number of recorded comorbidities,0–6
+diabetes,History of diabetes mellitus,0=No; 1=Yes
+hypertension,History of arterial hypertension,0=No; 1=Yes
+anxiety_history,Recorded history of anxiety,0=No; 1=Yes
+depression_history,Recorded history of depression,0=No; 1=Yes
+prior_treatment_failure,History of inadequate response/treatment failure,0=No; 1=Yes
+whoqol_physical_bl,WHOQOL-BREF: baseline physical domain,0–100; Higher score=better quality of life
+whoqol_psychological_bl,WHOQOL-BREF: baseline psychological domain,0–100; Higher score=better quality of life
+whoqol_social_bl,WHOQOL-BREF: baseline social relationships domain,0–100; Higher score=better quality of life
+whoqol_environment_bl,WHOQOL-BREF: baseline environment domain,0–100; Higher score=better quality of life
+treatment_group,Observed treatment group (exposure),0=Oral pharmacotherapy; 1=Oral pharmacotherapy + physiotherapy
+oral_medication,Main oral pharmacological treatment,1=Carbamazepine; 2=Oxcarbazepine; 3=Other oral anticonvulsant
+medication_adherence_0_10,Self-reported medication adherence,0=No adherence; 10=Optimal adherence
+physiotherapy_sessions,Number of physiotherapy sessions during the period,0=No physiotherapy; 1–16=Sessions completed
+adverse_event_3m,Record of at least one adverse event at 3 months,0=No; 1=Yes
+nrs_3m,Pain intensity measured with the NRS at 3 months,0=No pain; 10=Worst imaginable pain
+followup_complete,Indicator of complete follow-up record,0=Incomplete; 1=Complete
