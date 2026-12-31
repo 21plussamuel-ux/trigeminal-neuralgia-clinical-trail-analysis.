@@ -1,0 +1,8 @@
+nerve_branch,medication,senior_patients,avg_physical_qol,avg_pain_drop
+"V2 (Maxillary)",Oxcarbazepine,10,48.1,2.00
+"V3 (Mandibular)","Other Anticonvulsant",11,56.5,1.73
+"V2 (Maxillary)",Carbamazepine,24,53.3,1.71
+Multibranch,Carbamazepine,6,63,1.67
+"V3 (Mandibular)",Oxcarbazepine,10,53.8,1.50
+"V3 (Mandibular)",Carbamazepine,43,54.7,1.47
+"V1 (Ophthalmic)",Carbamazepine,17,48.5,1.29

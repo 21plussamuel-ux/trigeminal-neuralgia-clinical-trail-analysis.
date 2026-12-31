@@ -1,0 +1,3 @@
+diabetes_status,patient_count,avg_age,avg_baseline_pain,avg_physical_qol
+Non-Diabetic,427,57.2,7.18,52.1
+Diabetic,60,60.0,6.90,55.3

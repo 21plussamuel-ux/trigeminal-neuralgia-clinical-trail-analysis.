@@ -1,0 +1,5 @@
+history,study_arm,completed_patients,mean_pain_drop
+"Prior Failure","Combo (+ Physio)",119,1.91
+"Prior Failure","Oral Only",60,1.33
+"Treatment Naive","Combo (+ Physio)",137,1.72
+"Treatment Naive","Oral Only",123,1.07

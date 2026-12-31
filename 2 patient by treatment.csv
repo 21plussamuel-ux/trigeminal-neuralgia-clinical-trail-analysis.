@@ -1,0 +1,7 @@
+study_arm,drug_prescribed,patient_count,avg_baseline_pain,avg_3month_pain,mean_pain_improvement,adverse_events
+"Oral Pharmacotherapy + Physiotherapy",Carbamazepine,174,7.35,5.59,1.76,46
+"Oral Pharmacotherapy + Physiotherapy",Oxcarbazepine,53,7.21,5.26,1.94,20
+"Oral Pharmacotherapy + Physiotherapy","Other Anticonvulsant",29,7.21,5.41,1.79,7
+"Oral Pharmacotherapy Only",Carbamazepine,117,6.68,5.47,1.21,28
+"Oral Pharmacotherapy Only",Oxcarbazepine,42,6.95,5.95,1.00,13
+"Oral Pharmacotherapy Only","Other Anticonvulsant",24,7.13,5.92,1.21,3
