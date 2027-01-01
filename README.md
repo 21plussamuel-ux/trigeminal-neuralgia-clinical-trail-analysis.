@@ -60,6 +60,10 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 * **Key Data Cleaning Finding & Remediation:**
   * Identified **2 subjects (`NTG0436` and `NTG0446`)** containing the sentinel placeholder value **`999`** in `disease_duration_months` (representing unknown duration rather than 83 years).
   * In alignment with **ALCOA+ clinical data integrity principles**, both patient records were retained for efficacy analysis and `999` was recoded to **`NULL`** via a targeted `UPDATE` statement so baseline duration averages remained unbiased.
+patient_id	age_years	bmi_kg_m2	disease_duration_months	treatment_group	physiotherapy_sessions	nrs_3m	followup_complete	audit_finding
+NTG0436	63	19.7	999	1	3	5	1	Range Error: Duration outside 1-180m
+NTG0446	51	24	999	1	8	3	1	Range Error: Duration outside 1-180m
+<img width="961" height="73" alt="image" src="https://github.com/user-attachments/assets/a319268f-8824-44a2-a34e-73f97ea413f1" />
 
 ---
 
