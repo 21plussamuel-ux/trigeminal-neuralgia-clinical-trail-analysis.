@@ -8,7 +8,7 @@ The healthcare industry produces massive amounts of clinical research data. Thou
 
 This project focuses on transforming raw clinical trial data into a structured relational database and extracting meaningful insights about global clinical research activity.
 
-The ** analysis** helps identify:
+**The analysis** helps identify:
 
 ## organizations conducting the most clinical trials
 diseases receiving the most research attention
