@@ -29,24 +29,12 @@ Built using **MySQL** and **MySQL Workbench**, the project simulates real-world 
 ## 3. Project Architecture
 ```mermaid
 flowchart TD
-    A[Clinical Trials Dataset] --> B[PostgreSQL Staging Table]
-    B --> C[ETL Transformation Pipeline]
-    C --> D[Normalized Relational Database]
-    D --> E[SQL Analysis]
-    E --> F[Power BI Dashboard]
+    A[Clinical Trials Dataset from kaggle] --> B[MySQL Staging Table]
+    B --> C[Cleaning raw dataset]
+    C --> D[SQL Analysis]
+    D --> E[Power BI Dashboard]
 ```
 
-Clinical Trials Dataset
-↓
-PostgreSQL Staging Table
-↓
-ETL Transformation Pipeline
-↓
-Normalized Relational Database
-↓
-SQL Analysis
-↓
-Power BI Dashboard
 
 ## 4. Relational Database Architecture (Schema Normalization)
 To eliminate flat-file redundancy and enforce referential integrity, the raw 29-column staging table (`trigeminal`) was normalized into **4 relational domain tables** linked via `patient_id` Primary and Foreign Keys (`PK`/`FK`), alongside a human-readable reporting `VIEW` (`trigeminal_decoded`):
