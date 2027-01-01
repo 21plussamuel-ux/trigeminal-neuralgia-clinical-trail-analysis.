@@ -3,7 +3,7 @@ End-to-end SQL project analyzing clinical trial trends using MySQL workbench.
 Includes ERD diagram and power BI analysis.
 
 
-Clinical Trials Dataset → MySQL → Data Cleaning → SQL Analysis → Power BI Dashboard♠
+**Clinical Trials Dataset → MySQL → Data Cleaning → SQL Analysis → Power BI Dashboard♠**
 
 # <p align = " center" > Project Overview </p>
 The healthcare industry produces massive amounts of clinical research data.
