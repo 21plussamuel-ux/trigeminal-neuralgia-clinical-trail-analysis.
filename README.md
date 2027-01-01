@@ -27,6 +27,15 @@ Built using **MySQL** and **MySQL Workbench**, the project simulates real-world 
 
 ---
 ## 3. Project Architecture
+```mermaid
+flowchart TD
+    A[Clinical Trials Dataset] --> B[PostgreSQL Staging Table]
+    B --> C[ETL Transformation Pipeline]
+    C --> D[Normalized Relational Database]
+    D --> E[SQL Analysis]
+    E --> F[Power BI Dashboard]
+```
+
 Clinical Trials Dataset
 ↓
 PostgreSQL Staging Table
