@@ -76,11 +76,7 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 
 
 
-## organizations conducting the most clinical trials
-diseases receiving the most research attention
-distribution of clinical trials across phases
-most commonly tested medical interventions
-trends in global clinical research
+
 Project Architecture
 Clinical Trials Dataset
 ↓
