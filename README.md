@@ -78,7 +78,7 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 
 <img width="1041" height="73" alt="image" src="https://github.com/user-attachments/assets/e3bdf5f9-2a64-46a9-9e59-32be499112a5" />
 
-2. ** Primary Efficacy & Safety Summary Table**
+2. **Primary Efficacy & Safety Summary Table**
     SQL query—showing how 439 completed patients responded to each medication and physiotherapy combination at 3 months.
 
 
@@ -88,6 +88,61 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 • Adding Physiotherapy Boosted Pain Relief: Every medication achieved noticeably greater pain reduction when paired with physiotherapy (+1.76 to +1.94 points) compared to oral medication alone (+1.00 to +1.21 points).
 • Highest Efficacy Regimen: Oxcarbazepine + Physiotherapy produced the largest mean pain drop (+1.94 points, lowering pain from 7.21 to 5.26), though it also recorded the highest adverse event rate (37.7%).
 • Prescribing & Safety Balance: Carbamazepine was the most frequently prescribed drug (291 completed patients total) and offered a steady balance between pain relief and lower side-effect rates (23.9%–26.4%).
+
+3. **Baseline Comorbidity & Quality of Life Comparison**
+    across all 487 enrolled patients, comparing Non-Diabetic (n = 427) versus Diabetic (n = 60) subjects before starting treatment.
+
+<img width="481" height="73" alt="image" src="https://github.com/user-attachments/assets/3b9d9c14-a0ab-4956-9ecb-cdcb0f16bea5" />
+
+• Diabetes Prevalence: Out of 487 enrolled patients, 60 (12.3%) had comorbid diabetes (avg_age = 60.0 years), while 427 (87.7%) were non-diabetic (avg_age = 57.2 years).
+• Comparable Baseline Pain & Quality of Life: Diabetic patients did not present with worse trigeminal pain (6.90 vs. 7.18 NRS) or lower baseline physical quality of life (55.3 vs. 52.1 WHOQOL-BREF) compared to non-diabetic patients—confirming well-balanced baseline pain severity across comorbidity subgroups prior to intervention.
+
+4.**Prior Treatment History Subgroup Analysis**
+across all 439 completed patients—comparing how Prior Treatment Failure (n = 179) versus Treatment-Naive (n = 260) patients responded to combination therapy (Oral + Physiotherapy) versus Oral Only.
+
+
+<img width="401" height="121" alt="image" src="https://github.com/user-attachments/assets/8409c461-7b8c-4ed0-b515-06e150f951e1" />
+
+
+• Strongest Response in Refractory Patients: Patients with a history of prior treatment failure achieved the greatest overall pain reduction when receiving Combination Therapy (Oral + Physiotherapy), recording a +1.91-point mean pain drop (n = 119) compared to +1.33 points on Oral Only (n = 60).
+• Consistent Physiotherapy Benefit Across Both Cohorts: Adding physiotherapy improved 3-month pain relief in both subgroups—boosting pain reduction by +0.58 points in prior-failure patients (1.91 vs. 1.33) and by +0.65 points in treatment-naive patients (1.72 vs. 1.07).
+• Clinical Takeaway: Multimodal therapy (anticonvulsant + physiotherapy) is especially valuable for patients who previously failed standard oral monotherapy.
+
+5.**Multi-Center Enrollment, Attrition (Dropout), and Efficacy Audit**
+across all 4 clinical study sites (center_id 1–4), accounting for all 487 enrolled patients (439 completed + 48 dropouts = 9.9% overall trial attrition rate).
+
+<img width="561" height="121" alt="image" src="https://github.com/user-attachments/assets/6cf9416b-3f9b-4a1e-997c-b3b843d6f22b" />
+
+
+• Enrollment Volume vs. Retention: Center 1 was the highest-recruiting site (185 patients, 38.0% of total trial enrollment) and achieved the lowest dropout rate at 7.6% (14 dropouts), demonstrating strong patient retention.
+• Sites Requiring Clinical Monitoring: Center 4 (12.6% dropout rate) and Center 3 (11.9% dropout rate) had the highest 3-month patient attrition—making them primary targets for Clinical Research Associate (CRA) site-monitoring follow-up.
+• Consistent Efficacy Across Sites: Average 3-month pain reduction remained uniform across all four centers (+1.41 to +1.55 NRS points), confirming consistent protocol execution and outcome measurement across sites.
+
+6.**4-Table Senior Comorbid Subgroup Analysis**
+(age_years >= 60, comorbidity_count >= 1, followup_complete = 1, filtered to subgroups with n >= 5), revealing how older patients with comorbidities responded across specific trigeminal nerve branches and anticonvulsants.
+
+<img width="481" height="193" alt="image" src="https://github.com/user-attachments/assets/821a7c4a-5c61-49d4-bf9c-deea9dde7d14" />
+
+• Strongest Relief in Senior Patients: Senior comorbid patients with V2 (Maxillary) neuralgia treated with Oxcarbazepine (n = 10) achieved the highest pain reduction (+2.00 NRS points), despite starting with the lowest baseline physical quality of life (48.1 WHOQOL-BREF).
+• Most Common Senior Presentation: V3 (Mandibular) neuralgia treated with Carbamazepine was the largest senior comorbid cohort (n = 43, 35.5% of the 121 patients shown), delivering a steady +1.47-point mean pain reduction.
+• Anatomical Branch Trends: V2 (Maxillary) subgroups consistently showed stronger pain relief (+1.71 to +2.00) compared to V1 (Ophthalmic) patients on Carbamazepine (+1.29), highlighting anatomical variation in treatment response among older adults.
+
+7.**Top Clinical Responders per Study Center**
+(RANK() Window Function Output), highlighting the 13 top-responding patients (center_rank <= 2) across all 4 centers who achieved the greatest 3-month pain relief (5- to 6-point NRS reductions).
+
+<img width="641" height="337" alt="image" src="https://github.com/user-attachments/assets/f0a71b5d-1ab9-41f7-8c33-e81ef5ed03ea" />
+
+
+
+• Peak Trial Response (+6 NRS Reduction): Center 2 (NTG0394) and Center 4 (NTG0068, NTG0458) recorded the maximum observed pain reduction in the study (+6 points), while Center 1 (NTG0014, NTG0215, NTG0366) and Center 3 (NTG0150, NTG0152, NTG0236, NTG0392) tied for top site honors at +5 points.
+• Complete Pain Remission (nrs_3m = 0): Three top responders—NTG0394 (Center 2, baseline 6 -> 0), NTG0449 (Center 2, baseline 5 -> 0), and NTG0150 / NTG0236 (Center 3, baseline 5 -> 0)—achieved complete symptom resolution (0/10 pain) at Month 3.
+• Efficacy Across Extremes of Age: Top clinical response was not restricted to younger adults—patients aged 81 (NTG0215) and 88 (NTG0150) achieved the same +5-point maximum site pain reduction as a 30-year-old (NTG0366).
+• CDM Source-Data Verification (SDV) Value: Partitioning rankings by center_id automatically flags extreme super-responders at each hospital site for targeted source-document verification during clinical audits.
+
+
+
+
+
 
 
 ## 7. Repository Contents
