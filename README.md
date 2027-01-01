@@ -3,7 +3,7 @@ End-to-end SQL project analyzing clinical trial trends using MySQL workbench. In
 
 Clinical Trials Dataset → MySQL → Data Cleaning → SQL Analysis → Power BI Dashboard♠
 
-Project Overview
+# <p align = " center" > Project Overview </p>
 The healthcare industry produces massive amounts of clinical research data. Thousands of clinical trials are conducted globally to evaluate new drugs, treatments, and medical interventions.
 
 This project focuses on transforming raw clinical trial data into a structured relational database and extracting meaningful insights about global clinical research activity.
