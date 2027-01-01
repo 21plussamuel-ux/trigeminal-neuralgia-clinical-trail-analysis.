@@ -1,4 +1,4 @@
-# <p align = " center" > trigeminal-neuralgia-clinical-trail-analysis. </p>
+# <p align = " center" > Trigeminal-neuralgia-clinical-trail-analysis. </p>
 End-to-end SQL project analyzing clinical trial trends using MySQL workbench.
 Includes ERD diagram and power BI analysis.
 
