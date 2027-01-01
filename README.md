@@ -74,6 +74,12 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 ---
 ## 7.Key Findings
 1. **Audit Findings**
+ The image below shows CDM Range & Protocol Audit Output, showing the exact 2 out-of-range records (NTG0436 and NTG0446) flagged by your SQL edit check—both containing the sentinel placeholder value 999 in (disease_duration_months) (outside the valid 1–180 month protocol limit).
+
+<img width="1041" height="73" alt="image" src="https://github.com/user-attachments/assets/e3bdf5f9-2a64-46a9-9e59-32be499112a5" />
+
+
+
 
 ## 7. Repository Contents
 * `trigeminal_cdm_analysis.sql` — Complete SQL script covering schema normalization, PK/FK constraints, CDM edit checks, data cleaning, views, multi-table joins, and window functions.
