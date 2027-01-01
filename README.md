@@ -61,7 +61,7 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
   * Identified **2 subjects (`NTG0436` and `NTG0446`)** containing the sentinel placeholder value **`999`** in `disease_duration_months` (representing unknown duration rather than 83 years).
   * In alignment with **ALCOA+ clinical data integrity principles**, both patient records were retained for efficacy analysis and `999` was recoded to **`NULL`** via a targeted `UPDATE` statement so baseline duration averages remained unbiased.
 
-<img width="961" height="73" alt="image" src="https://github.com/user-attachments/assets/a319268f-8824-44a2-a34e-73f97ea413f1" />
+
 
 ---
 
@@ -78,7 +78,16 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 
 <img width="1041" height="73" alt="image" src="https://github.com/user-attachments/assets/e3bdf5f9-2a64-46a9-9e59-32be499112a5" />
 
+2. ** Primary Efficacy & Safety Summary Table**
+    SQL query—showing how 439 completed patients responded to each medication and physiotherapy combination at 3 months.
 
+
+<img width="641" height="193" alt="image" src="https://github.com/user-attachments/assets/f83d3107-75e5-4ce9-b752-1aa7cfee3910" />
+
+• Study Completion: Out of 487 enrolled patients, 439 (90.1%) completed the 3-month follow-up (256 in the Combination arm and 183 in the Oral Only arm).
+• Adding Physiotherapy Boosted Pain Relief: Every medication achieved noticeably greater pain reduction when paired with physiotherapy (+1.76 to +1.94 points) compared to oral medication alone (+1.00 to +1.21 points).
+• Highest Efficacy Regimen: Oxcarbazepine + Physiotherapy produced the largest mean pain drop (+1.94 points, lowering pain from 7.21 to 5.26), though it also recorded the highest adverse event rate (37.7%).
+• Prescribing & Safety Balance: Carbamazepine was the most frequently prescribed drug (291 completed patients total) and offered a steady balance between pain relief and lower side-effect rates (23.9%–26.4%).
 
 
 ## 7. Repository Contents
