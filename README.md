@@ -1,20 +1,13 @@
-# <p align = " center" > Trigeminal-neuralgia-clinical-trail-analysis. </p>
+
+# <p align = " center" > Trigeminal Neuralgia Clinical Trial — Clinical Data Management (CDM) & SQL Analysis. </p>
 End-to-end SQL project analyzing clinical trial trends using MySQL workbench.
 Includes ERD diagram and power BI analysis.
-<img width="736" height="1308" alt="download (22)" src="https://github.com/user-attachments/assets/79b635f3-fe04-4ecb-9427-f29c4b21962f" />
 
 
 **Clinical Trials Dataset → MySQL → Data Cleaning → SQL Analysis → Power BI Dashboard♠**
 
-# <p align = " center" > Project Overview </p>
-The healthcare industry produces massive amounts of clinical research data.
-Thousands of clinical trials are conducted globally to evaluate new drugs, treatments, and medical interventions.
-so one of the most neglected disease trigeminal neuralgia is 
-This project focuses on transforming raw clinical trial data into a structured relational database and extracting meaningful insights about ** trigeminal neuralgia** clinicaltrail.
 
-The analysis helps identify:
 
-# Trigeminal Neuralgia Clinical Trial — Clinical Data Management (CDM) & SQL Analysis
 
 ## 1. Executive Summary & Objective
 This project demonstrates an end-to-end **Clinical Data Management (CDM)** and **biostatistical SQL workflow** applied to a **487-patient Trigeminal Neuralgia clinical trial dataset** (29 clinical, demographic, and patient-reported outcome variables). 
