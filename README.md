@@ -1,6 +1,7 @@
 # <p align = " center" > Trigeminal-neuralgia-clinical-trail-analysis. </p>
 End-to-end SQL project analyzing clinical trial trends using MySQL workbench.
 Includes ERD diagram and power BI analysis.
+<img width="736" height="1308" alt="download (22)" src="https://github.com/user-attachments/assets/79b635f3-fe04-4ecb-9427-f29c4b21962f" />
 
 
 **Clinical Trials Dataset → MySQL → Data Cleaning → SQL Analysis → Power BI Dashboard♠**
