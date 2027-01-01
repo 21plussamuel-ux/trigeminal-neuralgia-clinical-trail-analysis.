@@ -44,7 +44,8 @@ To eliminate flat-file redundancy and enforce referential integrity, the raw 29-
 | **`treatment_outcomes`** | Child Table (`FK: patient_id`) | `treatment_group`, `oral_medication`, `medication_adherence_0_10`, `physiotherapy_sessions`, `adverse_event_3m`, `nrs_3m`, `followup_complete` |
 
 ### Entity-Relationship Diagram (ERD)
-![Database ERD Diagram](erd_diagram.png)
+![Database ERD Diagram](<img width="768" height="936" alt="ERD diagram" src="https://github.com/user-attachments/assets/5f35f2ef-5500-41bd-b63e-f6357d4c6b27" />
+)
 
 ---
 
