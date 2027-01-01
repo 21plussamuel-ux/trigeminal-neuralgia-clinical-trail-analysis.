@@ -26,8 +26,20 @@ Built using **MySQL** and **MySQL Workbench**, the project simulates real-world 
   * **Safety & Tolerability:** Incidence of treatment-emergent adverse events at 3 months (`adverse_event_3m`) and medication adherence (`0–10` scale).
 
 ---
+## 3. Project Architecture
+Clinical Trials Dataset
+↓
+PostgreSQL Staging Table
+↓
+ETL Transformation Pipeline
+↓
+Normalized Relational Database
+↓
+SQL Analysis
+↓
+Power BI Dashboard
 
-## 3. Relational Database Architecture (Schema Normalization)
+## 4. Relational Database Architecture (Schema Normalization)
 To eliminate flat-file redundancy and enforce referential integrity, the raw 29-column staging table (`trigeminal`) was normalized into **4 relational domain tables** linked via `patient_id` Primary and Foreign Keys (`PK`/`FK`), alongside a human-readable reporting `VIEW` (`trigeminal_decoded`):
 
 | Table Name | Role | Key Variables Included |
@@ -77,42 +89,10 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 
 
 
-Project Architecture
-Clinical Trials Dataset
-↓
-PostgreSQL Staging Table
-↓
-ETL Transformation Pipeline
-↓
-Normalized Relational Database
-↓
-SQL Analysis
-↓
-Power BI Dashboard
 
-Database Schema
-organizations
-trials
-conditions
-interventions
-trial_conditions
-trial_interventions
-The dataset was normalized into the following relational tables:
 
-This structure eliminates data duplication and enables efficient relational analysis.
 
-SQL Implementation
-The database schema and ETL pipeline are implemented in:
 
-clinical_trials_db.sql
-This file includes:
-
-table creation
-staging table
-ETL transformation
-analytical SQL queries
-Data Governance & Quality
-See /governance for:
 
 Role-based access control (data_steward / data_analyst / reporting_tool) with schema separation (raw / core / reporting)
 A full data dictionary with sensitivity notes
