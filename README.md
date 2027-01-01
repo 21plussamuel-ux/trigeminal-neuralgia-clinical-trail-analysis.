@@ -52,7 +52,7 @@ To eliminate flat-file redundancy and enforce referential integrity, the raw 29-
 
 ---
 
-## 4. Clinical Data Management (CDM) Edit Checks & Data Cleaning
+## 5. Clinical Data Management (CDM) Edit Checks & Data Cleaning
 Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` + CTE validation rules) were run against the study's official data dictionary to audit range limits, missing follow-up scores, and arm-specific protocol compliance:
 
 * **Range & Biological Plausibility Checks:** Verified `age_years` (18–89), `bmi_kg_m2` (16.0–43.0), `disease_duration_months` (1–180), `NRS` pain scores (0–10), and `WHOQOL-BREF` domains (0–100).
@@ -63,7 +63,7 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 
 ---
 
-## 5. Key SQL Analytical Workflows (`trigeminal_cdm_analysis.sql`)
+## 6. Key SQL Analytical Workflows (`trigeminal_cdm_analysis.sql`)
 1. **Decoded Reporting Layer (`CREATE VIEW`):** Preserved raw numeric codes in base tables while creating `trigeminal_decoded` to translate integers into clinical labels (`Carbamazepine`, `Oxcarbazepine`, `V1–V3`).
 2. **Efficacy & Safety Benefit-Risk Summary:** Grouped completed patients (`followup_complete = 1`) by study arm and anticonvulsant regimen to evaluate `mean_pain_improvement` alongside adverse event rates (`ae_rate_pct`).
 3. **Multi-Center Dropout & Quality-of-Life Analysis (`INNER JOIN` + `HAVING`):** Joined across all 4 tables to compare 3-month attrition rates across study centers (`center_id` 1–4) and evaluate outcomes in older comorbid subgroups (`age_years >= 60`).
@@ -71,13 +71,13 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 
 ---
 
-## 6. Repository Contents
+## 7. Repository Contents
 * `trigeminal_cdm_analysis.sql` — Complete SQL script covering schema normalization, PK/FK constraints, CDM edit checks, data cleaning, views, multi-table joins, and window functions.
 * `erd_diagram.png` — Entity-Relationship Diagram reverse-engineered in MySQL Workbench.
 
 ---
 
-## 7. Tools & Future Enhancements
+## 8. Tools & Future Enhancements
 * **Tools Used:** MySQL 8.0, MySQL Workbench (SQL Scripting, Data Cleaning, Reverse Engineering ERD), GitHub.
 * **Next Milestone:** Connecting the normalized `trigeminal_neurlgia` MySQL database to **Power BI Desktop** to build an interactive 1-page clinical monitoring and efficacy dashboard.
 
@@ -91,36 +91,5 @@ Before performing efficacy aggregations, automated SQL edit checks (`CASE WHEN` 
 
 
 
-Role-based access control (data_steward / data_analyst / reporting_tool) with schema separation (raw / core / reporting)
-A full data dictionary with sensitivity notes
-Documented requirements-discovery process
-Extended data-quality validation queries (reconciliation, orphan checks, duplicate checks, completeness checks)
-Governance files:
 
-governance/governance.sql — roles, raw / core / reporting schemas, least-privilege grants, core.load_audit_log, sensitivity comments
-governance/data_dictionary.md — column-level dictionary for the governed core schema
-governance/requirements_discovery.md — source evaluation, requirements, and success criteria
-governance/data_quality_checks.sql — post-load checks (reconciliation, null-date rate, orphans, duplicates, completeness, parse checks)
-governance/safe_date_fix.sql — safe_to_date() fix for out-of-range dates (2021-13-40) that crash TO_DATE; apply before relying on null-date handling
-Note: governance.sql assumes tables have been moved into raw / core / reporting (see the commented ALTER TABLE ... SET SCHEMA lines). Run the schema-creation + grant parts first, skip CREATE ROLE if you do not want to create real Postgres users, and run data_quality_checks.sql after each load — row_loss and orphan/duplicate checks should return 0, pct_null_dates should be stable.
 
-Dataset
-Source: ClinicalTrials.gov
-
-The full dataset contains approximately 496,000 clinical trial records.
-
-Due to GitHub file size limitations, the raw dataset is not included in this repository.
-
-A smaller subset of 1000 rows was used for development and demonstration purposes.
-
-Power BI Dashboard
-The project includes a multi-page interactive dashboard.
-
-Page 1 — Clinical Research Overview
-Displays high-level insights including:
-
-total clinical trials
-research organizations
-disease analysis
-clinical trial phases
-study types
